@@ -1,0 +1,112 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "e7aaba775beead64b0118948869ac0a630a1e94047d3a1eb0098cfe775360146",
+    "stateRoot": "sha256-8325372a731c26226605f1d92f6d38b50949ba23b9b76bb94968d0584ffcf9ae"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_0930ba1581ce44b0a5e154a5",
+    "createdAt": "2026-12-30T11:17:20.659Z",
+    "imageId": "skills",
+    "byteSha256": "e7aaba775beead64b0118948869ac0a630a1e94047d3a1eb0098cfe775360146",
+    "stateRoot": "sha256-8325372a731c26226605f1d92f6d38b50949ba23b9b76bb94968d0584ffcf9ae",
+    "query": "Bitcoin wallet boundary outside amount",
+    "match": "all",
+    "hitCount": 1,
+    "durationMs": 31,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-8325372a731c26226605f1d92f6d38b50949ba23b9b76bb94968d0584ffcf9ae",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "bitcoin",
+              "phrase": false
+            },
+            {
+              "text": "wallet",
+              "phrase": false
+            },
+            {
+              "text": "boundary",
+              "phrase": false
+            },
+            {
+              "text": "outside",
+              "phrase": false
+            },
+            {
+              "text": "amount",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-571fea87fe293566993f74c305d292442c043f27297bf2482abdfc271556a510",
+      "hits": [
+        {
+          "objectId": "sha256-fbad166ff991d58fa2cbc31cbe81e700a018d7182b38538c4fdbd930ceaf71ff",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-6e346d843dc0a9546e37816ede78abe42ea8e8065c573c5d8a3e0bca919d1359"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-8325372a731c26226605f1d92f6d38b50949ba23b9b76bb94968d0584ffcf9ae",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-571fea87fe293566993f74c305d292442c043f27297bf2482abdfc271556a510",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-fbad166ff991d58fa2cbc31cbe81e700a018d7182b38538c4fdbd930ceaf71ff",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-fc6193f92702db76458a47532223d715e7dc64fb39c692930de22c1ce6beb0a3"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-fbad166ff991d58fa2cbc31cbe81e700a018d7182b38538c4fdbd930ceaf71ff",
+        "start": 0,
+        "end": 1123
+      }
+    ]
+  }
+}

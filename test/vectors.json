@@ -1,0 +1,11 @@
+[
+  { "labels": ["outside", "inside"],   "status": "exact",     "fee": 1000, "missing": [],    "pairs": [[70000,71000]] },
+  { "labels": ["inside", "outside"],   "status": "exact",     "fee": 1000, "missing": [],    "pairs": [[29000,30000]] },
+  { "labels": ["inside", "inside"],    "status": "exact",     "fee": 1000, "missing": [],    "pairs": [[0,1000]] },
+  { "labels": ["outside", "outside"],  "status": "exact",     "fee": 1000, "missing": [],    "pairs": [[99000,100000]] },
+  { "labels": ["unknown", "inside"],   "status": "ambiguous", "fee": 1000, "missing": [0],   "pairs": [[0,1000],[70000,71000]] },
+  { "labels": ["unknown", "outside"],  "status": "ambiguous", "fee": 1000, "missing": [0],   "pairs": [[29000,30000],[99000,100000]] },
+  { "labels": ["inside", "unknown"],   "status": "ambiguous", "fee": 1000, "missing": [1],   "pairs": [[0,1000],[29000,30000]] },
+  { "labels": ["outside", "unknown"],  "status": "ambiguous", "fee": 1000, "missing": [1],   "pairs": [[70000,71000],[99000,100000]] },
+  { "labels": ["unknown", "unknown"],  "status": "ambiguous", "fee": 1000, "missing": [0,1], "pairs": [[0,1000],[29000,30000],[70000,71000],[99000,100000]] }
+]

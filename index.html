@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'">
+  <title>Where did the 99,000 sats go? • Wallet boundary</title>
+  <link rel="stylesheet" href="demo/style.css">
+  <script defer src="wallet.js"></script>
+  <script defer src="demo/view.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="9" fill="#192d3a"/>
+        <path d="M7 16h6c5 0 3-7 8-7h4M13 16c5 0 3 7 8 7h4" fill="none" stroke="#ffc170" stroke-width="2.5"/>
+        <g fill="#fff"><circle cx="7" cy="16" r="2.7"/><circle cx="24" cy="9" r="2.7"/><circle cx="24" cy="23" r="2.7"/></g>
+      </svg>Wallet boundary</div>
+      <span class="local">Offline · Synthetic Bitcoin data</span>
+    </header>
+    <h1>Where did the <em>99,000 sats</em> go?</h1>
+    <p class="lead">An explorer shows both outputs together. How much went outside this wallet?</p>
+    <noscript>Enable JavaScript locally to explore the nine cases.</noscript>
+    <div class="panels">
+      <section>
+        <div class="line"><h2>What do we know?</h2><button id="reset" type="button">Reset</button></div>
+        <div class="account">
+          <div>Wallet input<strong>100,000</strong></div>
+          <span>−</span><div>Outputs<strong>99,000</strong></div>
+          <span>=</span><div>Fee in sats<strong>1,000</strong></div>
+        </div>
+        <p>Which outputs belong to this wallet?</p>
+        <form id="labels"></form>
+      </section>
+      <section class="results" aria-live="polite" aria-atomic="true">
+        <div class="line"><h2 id="heading"></h2><span id="status"></span></div>
+        <p id="reason"></p>
+        <table>
+          <caption>Assumptions and outcomes in satoshis</caption>
+          <thead><tr><th>70,000</th><th>29,000</th><th>Outside</th><th>Decrease</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+        <p class="note">Wallet decrease = outside amount + fee.</p>
+      </section>
+    </div>
+    <section class="review">
+      <div>
+        <h2>Check a sample answer</h2>
+        <blockquote>“Exactly 99,000 sats went outside this wallet.”</blockquote>
+        <p class="scope">The demo checks this fixed example locally. No AI model runs here.</p>
+      </div>
+      <div role="status"><strong id="verdict"></strong> <span id="why"></span></div>
+    </section>
+    <p class="scope">An outside output could go to another wallet of the same person. These numbers tell us nothing about the purpose of a transfer.</p>
+    <details>
+      <summary>What does the Knolo receipt verify?</summary>
+      <p>The saved receipt covers the search for rule WB-1. The calculation runs here, separately. Changing a label never changes the receipt. This page makes no queries. To recheck the bundle locally, run <code>npm run verify</code> after installation.</p>
+      <p><a href="skills/wallet-boundary/SKILL.md">Rule WB-1</a> · <a href="evidence/boundary.receipt.json">Receipt</a> · <a href="evidence/boundary.verify.json">Verification output</a> · <a href="evidence/boundary.cite.json">Citation</a></p>
+    </details>
+  </main>
+</body>
+</html>

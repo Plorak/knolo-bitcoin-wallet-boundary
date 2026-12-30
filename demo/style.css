@@ -1,0 +1,85 @@
+:root {
+  font: 16px/1.48 system-ui, sans-serif;
+  color: #192d3a;
+  background: #f5f5f0;
+  --muted: #51616b;
+  --edge: #dde2e1;
+  --green: #08695b;
+}
+* { box-sizing: border-box }
+body, h1, h2, p, fieldset, legend, blockquote { margin: 0 }
+main { width: min(1056px, 94%); margin: auto; padding: 26px 0 42px }
+header, .brand, .line, .account { display: flex; align-items: center; justify-content: space-between }
+header { padding-bottom: 20px; border-bottom: 1px solid #d5dad9 }
+.brand { gap: 10px; font-size: 18px; font-weight: 720; letter-spacing: -.5px }
+.local, .scope, details { color: var(--muted); font-size: 14px }
+h1 { text-wrap: balance; margin: 32px 0 6px; font-size: clamp(32px, 4.7vw, 56px); letter-spacing: -.055em; line-height: 1.08 }
+em { color: #b24908; font-style: normal; white-space: nowrap }
+.lead { color: var(--muted); font-size: clamp(16px, 2vw, 19px); margin-bottom: 26px }
+.panels, .review { display: grid; grid-template-columns: 1fr 1.12fr; gap: 16px }
+section { padding: clamp(18px, 2.4vw, 28px); background: white; border: 1px solid var(--edge); border-radius: 20px }
+h2 { font-size: 22px; line-height: 1.22; letter-spacing: -.035em }
+button, summary { cursor: pointer; font-weight: 650 }
+button { border: 1px solid var(--edge); border-radius: 8px; padding: 6px 12px; background: white; color: var(--muted) }
+button:hover { background: #f2f5f5 }
+.account {
+  background: #192d3a; color: #d7e5ec; font-size: 13px;
+  margin: 20px 0; padding: 16px 18px; border-radius: 13px;
+}
+.account strong { display: block; font-size: clamp(19px, 2.1vw, 24px); color: white; letter-spacing: -.035em }
+.account div:last-child strong { color: #ffc170 }
+.account span { font-size: 21px }
+p { color: var(--muted) }
+fieldset, legend { padding: 0; border: 0; min-width: 0 }
+fieldset { margin-top: 16px }
+legend { font-weight: 650; margin-bottom: 6px }
+.choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px }
+label { position: relative; cursor: pointer }
+input { position: absolute; width: 1px; opacity: 0 }
+label span {
+  display: block; text-align: center; padding: 10px 0; font-size: 14px; font-weight: 600;
+  color: var(--muted); border: 1px solid #c9d1d6; border-radius: 10px;
+}
+label:hover span { border-color: #50636d }
+input:checked + span { background: #fff1d9; color: #804100; border-color: #e09835 }
+input[value=inside]:checked + span { background: #def6eb; color: var(--green); border-color: #3a998b }
+input[value=outside]:checked + span { background: #e5edfc; color: #244e9b; border-color: #6886c6 }
+input:focus-visible + span, :focus-visible { outline: 3px solid #3c75e1; outline-offset: 2px }
+.results { display: flex; flex-direction: column }
+#status { font-size: 13px; font-weight: 700; border-radius: 18px; padding: 5px 12px }
+.ambiguous { background: #fff1d9; color: #804100 }
+.exact { background: #def6eb; color: var(--green) }
+#reason { margin: 20px 0 12px }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums }
+caption { text-align: left; color: var(--muted); font-size: 13px; padding-bottom: 6px }
+th, td { text-align: left; border-bottom: 1px solid var(--edge); padding: 12px 0; font-size: 14px }
+th { color: var(--muted); background: #f6f8f8; padding: 8px 0; font-size: 13px }
+:is(td, th):nth-child(n+3) { text-align: right }
+td:nth-child(n+3) { font-weight: 650; font-size: 16px }
+.inside, .yes { color: var(--green) }
+.outside { color: #244e9b }
+.note { margin-top: auto; padding-top: 18px; font-size: 14px }
+.review { margin: 16px 0; align-items: center; background: #fffcf4; border-color: #e9ddc9 }
+.review h2 { font-size: 17px; margin-bottom: 6px }
+blockquote { font-family: Georgia, serif; font-size: 18px }
+.review [role=status] { padding-left: 24px; border-left: 1px solid #dacdb7 }
+.no { color: #a43523 }
+details { margin-top: 14px }
+summary, a { color: #205568 }
+details p { margin: 10px 0 }
+@media (max-width: 840px) {
+  main { width: min(560px, 94%); padding-top: 16px }
+  .panels, .review { grid-template-columns: 1fr }
+  .review [role=status] { padding: 0; border: 0 }
+  .local { font-size: 12px; max-width: 122px; text-align: right }
+  .brand { font-size: 16px; gap: 7px }
+  h1 { margin-top: 24px }
+}
+@media (max-width: 440px) {
+  section { padding: 14px }
+  .account { padding: 12px; font-size: 12px }
+  h2 { font-size: 18px }
+  th, td, caption { font-size: 12px }
+  td:nth-child(n+3), label span { font-size: 13px }
+  #status { font-size: 12px; padding: 4px 8px }
+}

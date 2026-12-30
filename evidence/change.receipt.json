@@ -1,0 +1,108 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "e7aaba775beead64b0118948869ac0a630a1e94047d3a1eb0098cfe775360146",
+    "stateRoot": "sha256-8325372a731c26226605f1d92f6d38b50949ba23b9b76bb94968d0584ffcf9ae"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_4e72a95a43b6448c8543a243",
+    "createdAt": "2026-12-30T11:17:20.708Z",
+    "imageId": "skills",
+    "byteSha256": "e7aaba775beead64b0118948869ac0a630a1e94047d3a1eb0098cfe775360146",
+    "stateRoot": "sha256-8325372a731c26226605f1d92f6d38b50949ba23b9b76bb94968d0584ffcf9ae",
+    "query": "Bitcoin change explorer payment",
+    "match": "all",
+    "hitCount": 1,
+    "durationMs": 24,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-8325372a731c26226605f1d92f6d38b50949ba23b9b76bb94968d0584ffcf9ae",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "bitcoin",
+              "phrase": false
+            },
+            {
+              "text": "change",
+              "phrase": false
+            },
+            {
+              "text": "explorer",
+              "phrase": false
+            },
+            {
+              "text": "payment",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-11a83a5618277f6d2d03ac9d635e09bbd66bbb3df29560349468b0ae346ec7eb",
+      "hits": [
+        {
+          "objectId": "sha256-a1e63625ebded5aec165412d108d4389e90afba732e86e4c5b220d15d275ba68",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-4f24d6a3c2fee2330057f6a08dcad655cda2b2c19cb2f9b04db183e98120bc8a"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-8325372a731c26226605f1d92f6d38b50949ba23b9b76bb94968d0584ffcf9ae",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-11a83a5618277f6d2d03ac9d635e09bbd66bbb3df29560349468b0ae346ec7eb",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-a1e63625ebded5aec165412d108d4389e90afba732e86e4c5b220d15d275ba68",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-9afa46cdb1b2e2f3f2fc422a2fe599048fc3dd933122ac35ea9ad66134e3ae2b"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-a1e63625ebded5aec165412d108d4389e90afba732e86e4c5b220d15d275ba68",
+        "start": 0,
+        "end": 837
+      }
+    ]
+  }
+}
